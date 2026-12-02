@@ -1,0 +1,24 @@
+{
+  "start_utc": "2026-12-07T00:00:00+00:00",
+  "duration_minutes": 45,
+  "people": [
+    {
+      "name": "Linh",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "from": "14:00",
+      "to": "18:00"
+    },
+    {
+      "name": "Robin",
+      "timezone": "Europe/London",
+      "from": "09:00",
+      "to": "13:00"
+    },
+    {
+      "name": "Sam",
+      "timezone": "America/New_York",
+      "from": "04:30",
+      "to": "08:00"
+    }
+  ]
+}
